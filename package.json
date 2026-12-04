@@ -1,7 +1,7 @@
 {
   "name": "elizaos-plugin-devx-tokencheck",
   "version": "0.1.2",
-  "description": "ElizaOS plugin: DevX Token Check rug/honeypot verdict (safe/caution/danger) before swaps on Base, Ethereum, Arbitrum, Optimism, Polygon, Robinhood Chain and Solana. $0.01 USDC per check via x402 from the agent wallet; free demo tokens. By Made by DevX.",
+  "description": "ElizaOS plugin: DevX Token Check rug/honeypot verdict (safe/caution/danger) before swaps on Base, Ethereum, Arbitrum, Optimism, Polygon, Robinhood Chain and Solana. 0.005 USDC per check via x402 from the agent wallet; free demo tokens. By Made by DevX.",
   "type": "module",
   "main": "dist/index.cjs",
   "module": "dist/index.js",
@@ -70,7 +70,7 @@
     "pluginParameters": {
       "EVM_PRIVATE_KEY": {
         "type": "string",
-        "description": "Agent wallet key (shared with plugin-evm). Pays $0.01 USDC on Base per paid check. Optional.",
+        "description": "Agent wallet key (shared with plugin-evm). Uses the live x402 quote (currently 0.005 USDC on Base per paid check). Optional.",
         "required": false,
         "sensitive": true
       },
